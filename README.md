@@ -1,6 +1,6 @@
 # مكتبة acp للغة APL
 
-كلمات عربية للغة APL تلف acp, acp.agent, acp.agent.connection, acp.agent.router, acp.client, acp.client.connection, acp.client.router, acp.connection, acp.contrib, acp.contrib.permissions, acp.contrib.session_state, acp.contrib.tool_calls, acp.core, acp.exceptions, acp.helpers, acp.interfaces, acp.meta, acp.router, acp.schema, acp.stdio, acp.task, acp.task.dispatcher, acp.task.queue, acp.task.sender, acp.task.state, acp.task.supervisor, acp.telemetry, acp.transports, acp.utils.
+كلمات عربية للغة APL تلف acp.
 
 ## التثبيت
 
@@ -16,10 +16,10 @@
 
 ## الاستخدام
 
-المكتبة بتلف حزمة Python اسمها acp، acp.agent، acp.agent.connection، acp.agent.router، acp.client، acp.client.connection، acp.client.router، acp.connection، acp.contrib، acp.contrib.permissions، acp.contrib.session_state، acp.contrib.tool_calls، acp.core، acp.exceptions، acp.helpers، acp.interfaces، acp.meta، acp.router، acp.schema، acp.stdio، acp.task، acp.task.dispatcher، acp.task.queue، acp.task.sender، acp.task.state، acp.task.supervisor، acp.telemetry، acp.transports، acp.utils، فلازم تكون متسطبة:
+المكتبة بتلف حزمة Python اسمها acp، فلازم تكون متسطبة:
 
 ```
-pip install acp acp.agent acp.agent.connection acp.agent.router acp.client acp.client.connection acp.client.router acp.connection acp.contrib acp.contrib.permissions acp.contrib.session_state acp.contrib.tool_calls acp.core acp.exceptions acp.helpers acp.interfaces acp.meta acp.router acp.schema acp.stdio acp.task acp.task.dispatcher acp.task.queue acp.task.sender acp.task.state acp.task.supervisor acp.telemetry acp.transports acp.utils
+pip install agent-client-protocol
 ```
 
 ## الكلمات اللي بتضيفها
